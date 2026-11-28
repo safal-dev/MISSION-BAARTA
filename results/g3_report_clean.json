@@ -1,0 +1,615 @@
+{
+  "summary": {
+    "n_clips": 36,
+    "n_tier_a": 28,
+    "top1": 26,
+    "top3": 26,
+    "top1_pct": 92.9,
+    "top3_pct": 92.9,
+    "text_ready_ms_p50": 274.0,
+    "text_ready_ms_p90": 532.2,
+    "PASS_top3_90pct": true
+  },
+  "rows": [
+    {
+      "n": 1,
+      "said": "हेलो नमस्ते",
+      "heard": "हेलू नमस्ती",
+      "want_tier": "A",
+      "want_id": "greet",
+      "variant": "clean",
+      "top3": [
+        "greet",
+        "demo",
+        "callback"
+      ],
+      "score": 0.432,
+      "text_ready_ms": 161,
+      "top1_hit": true,
+      "top3_hit": true
+    },
+    {
+      "n": 2,
+      "said": "तपाईंहरूको कम्पनीले के गर्छ",
+      "heard": "तपाईहरूको कम्पनी लिकि गर्छ",
+      "want_tier": "A",
+      "want_id": "what_is",
+      "variant": "clean",
+      "top3": [
+        "what_is",
+        "use_cases",
+        "who_are_you"
+      ],
+      "score": 0.281,
+      "text_ready_ms": 144,
+      "top1_hit": true,
+      "top3_hit": true
+    },
+    {
+      "n": 3,
+      "said": "बार्ता एआई के हो भन्नुस् न",
+      "heard": "बार्ता ययाइकीहो भन्नुस्न",
+      "want_tier": "A",
+      "want_id": "what_is",
+      "variant": "clean",
+      "top3": [
+        "what_is",
+        "callback",
+        "handoff"
+      ],
+      "score": 0.32,
+      "text_ready_ms": 422,
+      "top1_hit": true,
+      "top3_hit": true
+    },
+    {
+      "n": 4,
+      "said": "यो एजेन्टले कसरी काम गर्छ",
+      "heard": "यो एजेन्टले कसरी काम गर्छ",
+      "want_tier": "A",
+      "want_id": "how_works",
+      "variant": "clean",
+      "top3": [
+        "how_works",
+        "handoff",
+        "what_is"
+      ],
+      "score": 0.642,
+      "text_ready_ms": 410,
+      "top1_hit": true,
+      "top3_hit": true
+    },
+    {
+      "n": 5,
+      "said": "हामीले सुरु गर्न के गर्नुपर्छ",
+      "heard": "हामीले सुरु गर्न के गर्न पर्छ",
+      "want_tier": "A",
+      "want_id": "how_works",
+      "variant": "clean",
+      "top3": [
+        "how_works",
+        "demo",
+        "use_cases"
+      ],
+      "score": 0.677,
+      "text_ready_ms": 257,
+      "top1_hit": true,
+      "top3_hit": true
+    },
+    {
+      "n": 6,
+      "said": "यो सेवाको कति पैसा लाग्छ",
+      "heard": "यो सेवाको कथि पैसा लाग्छ",
+      "want_tier": "A",
+      "want_id": "pricing",
+      "variant": "clean",
+      "top3": [
+        "pricing",
+        "what_is",
+        "use_cases"
+      ],
+      "score": 0.554,
+      "text_ready_ms": 542,
+      "top1_hit": true,
+      "top3_hit": true
+    },
+    {
+      "n": 7,
+      "said": "एउटा कल गर्दा कति चार्ज लाग्छ",
+      "heard": "एउटा कल गरदा कति चार्ज लाख्छ",
+      "want_tier": "A",
+      "want_id": "pricing",
+      "variant": "clean",
+      "top3": [
+        "pricing",
+        "broadcast",
+        "reports"
+      ],
+      "score": 0.395,
+      "text_ready_ms": 449,
+      "top1_hit": true,
+      "top3_hit": true
+    },
+    {
+      "n": 8,
+      "said": "यसले नेपाली राम्रोसँग बुझ्छ",
+      "heard": "यसले नेपाली राम्रो सँग बुत्छ",
+      "want_tier": "A",
+      "want_id": "languages",
+      "variant": "clean",
+      "top3": [
+        "languages",
+        "how_works",
+        "handoff"
+      ],
+      "score": 0.454,
+      "text_ready_ms": 346,
+      "top1_hit": true,
+      "top3_hit": true
+    },
+    {
+      "n": 9,
+      "said": "अंग्रेजी र नेपाली मिसाएर बोल्दा हुन्छ",
+      "heard": "अङग्रेजी र नेपाली मिसाय र बोल्दा हुन्छ",
+      "want_tier": "A",
+      "want_id": "languages",
+      "variant": "clean",
+      "top3": [
+        "languages",
+        "reports",
+        "who_are_you"
+      ],
+      "score": 0.48,
+      "text_ready_ms": 183,
+      "top1_hit": true,
+      "top3_hit": true
+    },
+    {
+      "n": 10,
+      "said": "यो कस्तो कस्तो व्यवसायले प्रयोग गर्छ",
+      "heard": "यो कस्तो कस्तो व्यवसाआएले प्रयोग गर्छ",
+      "want_tier": "A",
+      "want_id": "use_cases",
+      "variant": "clean",
+      "top3": [
+        "use_cases",
+        "demo",
+        "handoff"
+      ],
+      "score": 0.452,
+      "text_ready_ms": 521,
+      "top1_hit": true,
+      "top3_hit": true
+    },
+    {
+      "n": 11,
+      "said": "हाम्रो कलेजको लागि यो काम लाग्छ",
+      "heard": "हाम्रू कलिसको लागि यो काम लाग छ",
+      "want_tier": "A",
+      "want_id": "use_cases",
+      "variant": "clean",
+      "top3": [
+        "use_cases",
+        "handoff",
+        "pricing"
+      ],
+      "score": 0.407,
+      "text_ready_ms": 545,
+      "top1_hit": true,
+      "top3_hit": true
+    },
+    {
+      "n": 12,
+      "said": "एआईले जवाफ दिन नसके के हुन्छ",
+      "heard": "य ाइले जबाब दिन नसक कि हुन्छ",
+      "want_tier": "A",
+      "want_id": "handoff",
+      "variant": "clean",
+      "top3": [
+        "handoff",
+        "who_are_you",
+        "bye"
+      ],
+      "score": 0.227,
+      "text_ready_ms": 305,
+      "top1_hit": true,
+      "top3_hit": true
+    },
+    {
+      "n": 13,
+      "said": "कल हाम्रो कर्मचारीलाई सार्न मिल्छ",
+      "heard": "कल हाम्रु कर्मचारीलाई सार्न मिल्छ",
+      "want_tier": "A",
+      "want_id": "handoff",
+      "variant": "clean",
+      "top3": [
+        "handoff",
+        "broadcast",
+        "reports"
+      ],
+      "score": 0.546,
+      "text_ready_ms": 369,
+      "top1_hit": true,
+      "top3_hit": true
+    },
+    {
+      "n": 14,
+      "said": "कलको रिपोर्ट हेर्न पाइन्छ",
+      "heard": "कॉल को रिपोर्टे र पाइन छ",
+      "want_tier": "A",
+      "want_id": "reports",
+      "variant": "clean",
+      "top3": [
+        "reports",
+        "who_are_you",
+        "greet"
+      ],
+      "score": 0.318,
+      "text_ready_ms": 274,
+      "top1_hit": true,
+      "top3_hit": true
+    },
+    {
+      "n": 15,
+      "said": "कति कल आयो भनेर कहाँ हेर्ने",
+      "heard": "कतिकल आयो भने र काहा हेर्नी",
+      "want_tier": "A",
+      "want_id": "reports",
+      "variant": "clean",
+      "top3": [
+        "reports",
+        "handoff",
+        "demo"
+      ],
+      "score": 0.474,
+      "text_ready_ms": 261,
+      "top1_hit": true,
+      "top3_hit": true
+    },
+    {
+      "n": 16,
+      "said": "धेरै ग्राहकलाई एकैपटक फोन गर्न मिल्छ",
+      "heard": "",
+      "want_tier": "A",
+      "want_id": "broadcast",
+      "variant": "clean",
+      "top3": [],
+      "score": 0,
+      "text_ready_ms": null,
+      "top1_hit": false,
+      "top3_hit": false
+    },
+    {
+      "n": 17,
+      "said": "सबै विद्यार्थीलाई सूचनाको कल पठाउनु छ",
+      "heard": "सबै विद्यार्थीलाई सुचनाको कल पठाउनु छ",
+      "want_tier": "A",
+      "want_id": "broadcast",
+      "variant": "clean",
+      "top3": [
+        "broadcast",
+        "handoff",
+        "pricing"
+      ],
+      "score": 0.518,
+      "text_ready_ms": 155,
+      "top1_hit": true,
+      "top3_hit": true
+    },
+    {
+      "n": 18,
+      "said": "मलाई एकपटक डेमो देखाइदिनुस्",
+      "heard": "मलाई एक पटक डेमो देखाइ दिनुस",
+      "want_tier": "A",
+      "want_id": "demo",
+      "variant": "clean",
+      "top3": [
+        "demo",
+        "human",
+        "broadcast"
+      ],
+      "score": 0.416,
+      "text_ready_ms": 43,
+      "top1_hit": true,
+      "top3_hit": true
+    },
+    {
+      "n": 19,
+      "said": "डेमो हेर्न के गर्नुपर्छ",
+      "heard": "डिमोर नककी गरनु पडछ",
+      "want_tier": "A",
+      "want_id": "demo",
+      "variant": "clean",
+      "top3": [
+        "demo",
+        "reports",
+        "languages"
+      ],
+      "score": 0.069,
+      "text_ready_ms": 38,
+      "top1_hit": true,
+      "top3_hit": true
+    },
+    {
+      "n": 20,
+      "said": "म अहिले व्यस्त छु पछि फोन गर्नुस्",
+      "heard": "म ऐइले वेस्त चु पचिकल गर्नोस्",
+      "want_tier": "A",
+      "want_id": "callback",
+      "variant": "clean",
+      "top3": [
+        "callback",
+        "broadcast",
+        "how_works"
+      ],
+      "score": 0.178,
+      "text_ready_ms": 128,
+      "top1_hit": true,
+      "top3_hit": true
+    },
+    {
+      "n": 21,
+      "said": "अहिले मिटिङमा छु भोलि कुरा गरौं",
+      "heard": "अहिले मिटिङगमा छुप भोलि कल गरुँ",
+      "want_tier": "A",
+      "want_id": "callback",
+      "variant": "clean",
+      "top3": [
+        "callback",
+        "broadcast",
+        "reports"
+      ],
+      "score": 0.411,
+      "text_ready_ms": 484,
+      "top1_hit": true,
+      "top3_hit": true
+    },
+    {
+      "n": 22,
+      "said": "हामीलाई यो चाहिँदैन",
+      "heard": "",
+      "want_tier": "A",
+      "want_id": "not_interested",
+      "variant": "clean",
+      "top3": [],
+      "score": 0,
+      "text_ready_ms": null,
+      "top1_hit": false,
+      "top3_hit": false
+    },
+    {
+      "n": 23,
+      "said": "मलाई रुचि छैन धन्यवाद",
+      "heard": "मलाई रुची छैन धन्दे बाद",
+      "want_tier": "A",
+      "want_id": "not_interested",
+      "variant": "clean",
+      "top3": [
+        "not_interested",
+        "bye",
+        "reports"
+      ],
+      "score": 0.681,
+      "text_ready_ms": -10,
+      "top1_hit": true,
+      "top3_hit": true
+    },
+    {
+      "n": 24,
+      "said": "तपाईं मान्छे हो कि एआई",
+      "heard": "तपाई मान्छै होकी ए आइ",
+      "want_tier": "A",
+      "want_id": "who_are_you",
+      "variant": "clean",
+      "top3": [
+        "who_are_you",
+        "human",
+        "what_is"
+      ],
+      "score": 0.353,
+      "text_ready_ms": 121,
+      "top1_hit": true,
+      "top3_hit": true
+    },
+    {
+      "n": 25,
+      "said": "म कोसँग कुरा गर्दैछु",
+      "heard": "मक्कोसँग कुरा गर्दैछु",
+      "want_tier": "A",
+      "want_id": "who_are_you",
+      "variant": "clean",
+      "top3": [
+        "who_are_you",
+        "human",
+        "languages"
+      ],
+      "score": 0.762,
+      "text_ready_ms": 399,
+      "top1_hit": true,
+      "top3_hit": true
+    },
+    {
+      "n": 26,
+      "said": "मलाई तपाईंको टिमसँग कुरा गर्नु छ",
+      "heard": "मलाई तपाईको टीमसँग कुरा गर्नु छ",
+      "want_tier": "A",
+      "want_id": "human",
+      "variant": "clean",
+      "top3": [
+        "human",
+        "demo",
+        "who_are_you"
+      ],
+      "score": 0.672,
+      "text_ready_ms": 269,
+      "top1_hit": true,
+      "top3_hit": true
+    },
+    {
+      "n": 27,
+      "said": "म्यानेजरलाई फोन दिनुस्",
+      "heard": "मैनेजर लाइफ फोन दिनुस्",
+      "want_tier": "A",
+      "want_id": "human",
+      "variant": "clean",
+      "top3": [
+        "human",
+        "callback",
+        "not_interested"
+      ],
+      "score": 0.383,
+      "text_ready_ms": -110,
+      "top1_hit": true,
+      "top3_hit": true
+    },
+    {
+      "n": 28,
+      "said": "ल हुन्छ धन्यवाद राख्छु",
+      "heard": "ल हुनचद हंदेवाद राखसू",
+      "want_tier": "A",
+      "want_id": "bye",
+      "variant": "clean",
+      "top3": [
+        "bye",
+        "who_are_you",
+        "what_is"
+      ],
+      "score": 0.302,
+      "text_ready_ms": 164,
+      "top1_hit": true,
+      "top3_hit": true
+    },
+    {
+      "n": 29,
+      "said": "हाम्रो कलेजमा दिनको पाँच सय कल आउँछ कति खर्च होला",
+      "heard": "",
+      "want_tier": "B",
+      "want_id": null,
+      "variant": "clean",
+      "top3": [],
+      "score": 0,
+      "text_ready_ms": null,
+      "top1_hit": null,
+      "top3_hit": null
+    },
+    {
+      "n": 30,
+      "said": "हाम्रो आफ्नै सफ्टवेयरसँग जोड्न मिल्छ",
+      "heard": "हाम्रो आफने सफ्टवेट सँग जोडना मिल्छ",
+      "want_tier": "B",
+      "want_id": null,
+      "variant": "clean",
+      "top3": [
+        "handoff",
+        "use_cases",
+        "human"
+      ],
+      "score": 0.256,
+      "text_ready_ms": 306,
+      "top1_hit": null,
+      "top3_hit": null
+    },
+    {
+      "n": 31,
+      "said": "एजेन्टको आवाज महिलाको हुन्छ कि पुरुषको",
+      "heard": "यजिनको आवाज मिलाको हुन्छकि पुरुसको",
+      "want_tier": "B",
+      "want_id": null,
+      "variant": "clean",
+      "top3": [
+        "who_are_you",
+        "not_interested",
+        "pricing"
+      ],
+      "score": 0.199,
+      "text_ready_ms": 491,
+      "top1_hit": null,
+      "top3_hit": null
+    },
+    {
+      "n": 32,
+      "said": "हाम्रो ग्राहकको डाटा सुरक्षित हुन्छ",
+      "heard": "हामरो ग्रहकको डाटा सुरक्षित हुन्छ",
+      "want_tier": "B",
+      "want_id": null,
+      "variant": "clean",
+      "top3": [
+        "who_are_you",
+        "bye",
+        "use_cases"
+      ],
+      "score": 0.145,
+      "text_ready_ms": 554,
+      "top1_hit": null,
+      "top3_hit": null
+    },
+    {
+      "n": 33,
+      "said": "आज पानी पर्छ कि पर्दैन",
+      "heard": "आजो पानी पर्ष कि पर्दोैन",
+      "want_tier": "C",
+      "want_id": null,
+      "variant": "clean",
+      "top3": [
+        "pricing",
+        "use_cases",
+        "reports"
+      ],
+      "score": 0.218,
+      "text_ready_ms": 159,
+      "top1_hit": null,
+      "top3_hit": null
+    },
+    {
+      "n": 34,
+      "said": "नेपाल र भारतको क्रिकेट खेल कसले जित्यो",
+      "heard": "नेपाल र भारतको क्रिकेट खेल कलेजी त्यो",
+      "want_tier": "C",
+      "want_id": null,
+      "variant": "clean",
+      "top3": [
+        "languages",
+        "use_cases",
+        "reports"
+      ],
+      "score": 0.155,
+      "text_ready_ms": 364,
+      "top1_hit": null,
+      "top3_hit": null
+    },
+    {
+      "n": 35,
+      "said": "मलाई एउटा राम्रो मोबाइल किन्नु छ कुन किन्ने",
+      "heard": "मलाई एउटा रामरु मोबाइल किन्नो छ कुन किन्ने",
+      "want_tier": "C",
+      "want_id": null,
+      "variant": "clean",
+      "top3": [
+        "pricing",
+        "languages",
+        "human"
+      ],
+      "score": 0.168,
+      "text_ready_ms": 197,
+      "top1_hit": null,
+      "top3_hit": null
+    },
+    {
+      "n": 36,
+      "said": "काठमाडौंबाट पोखरा जान कति घण्टा लाग्छ",
+      "heard": "काटमण्डु बाट पोखर जाना कति घण्टा लाग्छ",
+      "want_tier": "C",
+      "want_id": null,
+      "variant": "clean",
+      "top3": [
+        "pricing",
+        "use_cases",
+        "reports"
+      ],
+      "score": 0.226,
+      "text_ready_ms": 535,
+      "top1_hit": null,
+      "top3_hit": null
+    }
+  ]
+}

@@ -1,0 +1,115 @@
+pre-synthesising answer bank (cached audio for tiers A and C)…
+ 1 ✗ want A:greet          got C:-              s=0.00 text@513 resp=514 ms (ep 392) | elonmost
+ 2 ✓ want A:what_is        got A:what_is        s=0.48 text@602 resp=603 ms (ep 426) | तपाइहरूको कम्पनीले के गर्छ
+ 3 ✓ want A:what_is        got A:what_is        s=0.46 text@356 resp=357 ms (ep 356) | बार्ता ए आइके हो भनुस न
+ 4 ✓ want A:how_works      got A:how_works      s=0.55 text@356 resp=357 ms (ep 356) | यो एजेनटली कसरी काम गर्छ
+ 5 ✓ want A:how_works      got A:how_works      s=0.79 text@561 resp=562 ms (ep 387) | हामेले सुरु गर्न के गर्नुपर्छ
+ 6 ✓ want A:pricing        got A:pricing        s=0.67 text@627 resp=627 ms (ep 451) | यु सेवाको कति पैसा लाग्छ
+ 7 ✗ want A:pricing        got B:-              s=0.36 text@559 resp=1337 ms (ep 384) | एउटा कल गडा कतिचार्ज लाग छ
+ 8 ✗ want A:languages      got B:-              s=0.40 text@415 resp=1184 ms (ep 414) | यसले नेपाली राम्रोसम्म भुत्छ
+ 9 ✓ want A:languages      got A:languages      s=0.52 text@396 resp=398 ms (ep 396) | अङग्रेजी र नेपाली मिसाए र बोल्दा हुन्छ
+10 ✓ want A:use_cases      got A:use_cases      s=0.49 text@592 resp=593 ms (ep 402) | यो कस्तो कस्तो व्यवसायलै प्रयोग गर् छ
+11 ✗ want A:use_cases      got B:-              s=0.34 text@404 resp=1281 ms (ep 404) | हामनो कॉलेजको लागियो काम लाग छ
+12 ✗ want A:handoff        got C:-              s=0.16 text@387 resp=388 ms (ep 387) | ए आईली जोबाफ तीन नसकिकि हुन्छ
+13 ✗ want A:handoff        got B:-              s=0.39 text@576 resp=1366 ms (ep 401) | कल हाम्रो कर्मचारीलाई सान मेलछ
+14 ✗ want A:reports        got B:-              s=0.42 text@410 resp=1212 ms (ep 410) | कलको रिपोर्ट हेन पाइन्छ
+15 ✗ want A:reports        got B:-              s=0.39 text@595 resp=1388 ms (ep 421) | कतिकल आयो बनेर कहा हेने
+16 ✗ want A:broadcast      got B:-              s=0.29 text@600 resp=1382 ms (ep 393) | तिरे ग्राहकलाई एकैपटक फोन गरण मिझ
+17 ✓ want A:broadcast      got A:broadcast      s=0.46 text@613 resp=614 ms (ep 413) | तबै विद्याटीलाई सुचनाको कल पठाउनु छ
+18 ✓ want A:demo           got A:demo           s=0.49 text@346 resp=347 ms (ep 346) | मलाई एकपटक डेमो देखाइ दिन
+19 ✗ want A:demo           got B:-              s=0.38 text@667 resp=1477 ms (ep 420) | देमु हेन के गर्नु पर्छ
+20 ✗ want A:callback       got B:-              s=0.37 text@310 resp=1041 ms (ep 310) | म अहिले बेश त छुपचि फोन गर्न
+21 ✓ want A:callback       got A:callback       s=0.50 text@369 resp=369 ms (ep 369) | अहिले मितिन मा सु बोली कुरा गरौन
+22 ✗ want A:not_interested got C:-              s=0.24 text@524 resp=524 ms (ep 383) | हमीलाई एउ चाही देना
+23 ✗ want A:not_interested got B:-              s=0.30 text@380 resp=1130 ms (ep 380) | मुलाई रुजीत छैन धन्यबाद
+24 ✗ want A:who_are_you    got B:-              s=0.37 text@575 resp=1315 ms (ep 413) | तपाईन मानसे हो की एआई
+25 ✗ want A:who_are_you    got B:-              s=0.29 text@565 resp=1310 ms (ep 412) | मोको सनकुरा गर्देछु
+26 ✗ want A:human          got B:-              s=0.29 text@349 resp=1099 ms (ep 349) | मलाई तपाइनको ठिम सम कुरा गर्नुछ
+27 ✗ want A:human          got C:-              s=0.07 text@494 resp=495 ms (ep 356) | मan is er लife फone दिनes
+28 ✗ want A:bye            got C:-              s=0.24 text@361 resp=362 ms (ep 361) | ल हुनछ थनि बाद राखसु
+29 ✓ want B:-              got B:-              s=0.24 text@644 resp=1515 ms (ep 415) | हाम्रो कलेसमा दिनको पासैकल आउँछ कति खर्च होला
+30 ✗ want B:-              got C:-              s=0.12 text@622 resp=624 ms (ep 433) | हाम रो आफने सफ्ट वेरसम जोरणम मिलछ
+31 ✗ want B:-              got C:-              s=0.21 text@420 resp=421 ms (ep 420) | इजेनटको आवाज महिलाको हुन्छ किपुरुसको
+32 ✗ want B:-              got C:-              s=0.19 text@584 resp=585 ms (ep 408) | हाम्रू ग्राहकको डाटा सुरक्षित हुन्छ
+33 ✓ want C:-              got C:-              s=0.15 text@578 resp=579 ms (ep 412) | आजो पानी पर्षकिपर देन
+34 ✓ want C:-              got C:-              s=0.18 text@374 resp=375 ms (ep 374) | नेपाल र भारतको क्रिकेट खेल कसले जिक्दियो
+35 ✓ want C:-              got C:-              s=0.17 text@643 resp=643 ms (ep 432) | मलाई एउटा रामरो मोबाइल किनौ छकुन किनने
+36 ✓ want C:-              got C:-              s=0.18 text@681 resp=682 ms (ep 476) | काटमादोमबाट पोखरा जानकरति घण्टा लाग्छ
+{
+  "settings": {
+    "voice": "models/vits-piper-ne_NP-google-medium/ne_NP-google-medium.onnx",
+    "llm_ms": 650,
+    "min_silence": 0.2,
+    "hop": 0.2,
+    "threads": 6,
+    "clean": false,
+    "out": "results/sim_repeat_2.json"
+  },
+  "turns": 36,
+  "correct": 15,
+  "by_expected_tier": {
+    "A": {
+      "n": 28,
+      "correct": 10
+    },
+    "B": {
+      "n": 4,
+      "correct": 1
+    },
+    "C": {
+      "n": 4,
+      "correct": 4
+    }
+  },
+  "response_ms_by_actual_tier": {
+    "A": {
+      "p50": 480.0,
+      "p90": 615.3,
+      "max": 627.0,
+      "n": 10
+    },
+    "B": {
+      "p50": 1312.5,
+      "p90": 1450.3000000000002,
+      "max": 1515.0,
+      "n": 14
+    },
+    "C": {
+      "p50": 519.0,
+      "p90": 641.1,
+      "max": 682.0,
+      "n": 12
+    }
+  },
+  "endpoint_ms": {
+    "p50": 401.5,
+    "p90": 429.0,
+    "max": 476.0,
+    "n": 36
+  },
+  "text_ready_ms": {
+    "p50": 541.5,
+    "p90": 635.0,
+    "max": 681.0,
+    "n": 36
+  },
+  "llm_budget_ms_for_1s": {
+    "p50": 328.5,
+    "p90": 514.0,
+    "max": 560.0,
+    "n": 36
+  },
+  "retrieval_on_asr_text": {
+    "top1": 26,
+    "top3": 27,
+    "n": 28
+  },
+  "under_1s": 22,
+  "false_cutoffs": 0,
+  "asr_decode_ms": {
+    "p50": 140.32995700836182,
+    "p90": 195.71206569671634,
+    "max": 247.3428249359131,
+    "n": 182
+  }
+}

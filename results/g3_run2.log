@@ -1,0 +1,102 @@
+found 36/36 recorded clips
+
+
+=== clean ===
+ 1 [clean] ✓ text@161ms | heard: हेलू नमस्ती
+ 2 [clean] ✓ text@144ms | heard: तपाईहरूको कम्पनी लिकि गर्छ
+ 3 [clean] ✓ text@422ms | heard: बार्ता ययाइकीहो भन्नुस्न
+ 4 [clean] ✓ text@410ms | heard: यो एजेन्टले कसरी काम गर्छ
+ 5 [clean] ✓ text@257ms | heard: हामीले सुरु गर्न के गर्न पर्छ
+ 6 [clean] ✓ text@542ms | heard: यो सेवाको कथि पैसा लाग्छ
+ 7 [clean] ✓ text@449ms | heard: एउटा कल गरदा कति चार्ज लाख्छ
+ 8 [clean] ✓ text@346ms | heard: यसले नेपाली राम्रो सँग बुत्छ
+ 9 [clean] ✓ text@183ms | heard: अङग्रेजी र नेपाली मिसाय र बोल्दा हुन्छ
+10 [clean] ✓ text@521ms | heard: यो कस्तो कस्तो व्यवसाआएले प्रयोग गर्छ
+11 [clean] ✓ text@545ms | heard: हाम्रू कलिसको लागि यो काम लाग छ
+12 [clean] ✓ text@305ms | heard: य ाइले जबाब दिन नसक कि हुन्छ
+13 [clean] ✓ text@369ms | heard: कल हाम्रु कर्मचारीलाई सार्न मिल्छ
+14 [clean] ✓ text@274ms | heard: कॉल को रिपोर्टे र पाइन छ
+15 [clean] ✓ text@261ms | heard: कतिकल आयो भने र काहा हेर्नी
+16 [clean] ✗ text@Nonems | heard: 
+17 [clean] ✓ text@155ms | heard: सबै विद्यार्थीलाई सुचनाको कल पठाउनु छ
+18 [clean] ✓ text@43ms | heard: मलाई एक पटक डेमो देखाइ दिनुस
+19 [clean] ✓ text@38ms | heard: डिमोर नककी गरनु पडछ
+20 [clean] ✓ text@128ms | heard: म ऐइले वेस्त चु पचिकल गर्नोस्
+21 [clean] ✓ text@484ms | heard: अहिले मिटिङगमा छुप भोलि कल गरुँ
+22 [clean] ✗ text@Nonems | heard: 
+23 [clean] ✓ text@-10ms | heard: मलाई रुची छैन धन्दे बाद
+24 [clean] ✓ text@121ms | heard: तपाई मान्छै होकी ए आइ
+25 [clean] ✓ text@399ms | heard: मक्कोसँग कुरा गर्दैछु
+26 [clean] ✓ text@269ms | heard: मलाई तपाईको टीमसँग कुरा गर्नु छ
+27 [clean] ✓ text@-110ms | heard: मैनेजर लाइफ फोन दिनुस्
+28 [clean] ✓ text@164ms | heard: ल हुनचद हंदेवाद राखसू
+29 [clean] · text@Nonems | heard: 
+30 [clean] · text@306ms | heard: हाम्रो आफने सफ्टवेट सँग जोडना मिल्छ
+31 [clean] · text@491ms | heard: यजिनको आवाज मिलाको हुन्छकि पुरुसको
+32 [clean] · text@554ms | heard: हामरो ग्रहकको डाटा सुरक्षित हुन्छ
+33 [clean] · text@159ms | heard: आजो पानी पर्ष कि पर्दोैन
+34 [clean] · text@364ms | heard: नेपाल र भारतको क्रिकेट खेल कलेजी त्यो
+35 [clean] · text@197ms | heard: मलाई एउटा रामरु मोबाइल किन्नो छ कुन किन्ने
+36 [clean] · text@535ms | heard: काटमण्डु बाट पोखर जाना कति घण्टा लाग्छ
+{
+  "n_clips": 36,
+  "n_tier_a": 28,
+  "top1": 26,
+  "top3": 26,
+  "top1_pct": 92.9,
+  "top3_pct": 92.9,
+  "text_ready_ms_p50": 274.0,
+  "text_ready_ms_p90": 532.2,
+  "PASS_top3_90pct": true
+}
+saved /Users/admin/Desktop/stt/results/g3_report_clean.json
+
+=== phone ===
+ 1 [phone] ✓ text@404ms | heard: elu नमसत
+ 2 [phone] ✓ text@616ms | heard: तपाईंहरूको कम्पनीले के गर्छ
+ 3 [phone] ✓ text@715ms | heard: बारता या इकiो भलनसन
+ 4 [phone] ✓ text@688ms | heard: यो एजेन्टले कसरी काम गर्छ
+ 5 [phone] ✓ text@575ms | heard: हामीले सुरु गर्न के गर्नो पर्छ
+ 6 [phone] ✓ text@709ms | heard: यो सेवाको कथि पैसा लाग्छ
+ 7 [phone] ✓ text@811ms | heard: एउटा कल गरदा कति तार्ज लाख्छ
+ 8 [phone] ✓ text@694ms | heard: यसले नेपाली रामरो सँग भुत्छ
+ 9 [phone] ✓ text@550ms | heard: अङग्रेजीरो नेपाली मिसाएरो बोल्दा हुन्छ
+10 [phone] ✓ text@798ms | heard: यो कस्टो कस्टो व्यवसा आले परयो बर्छ
+11 [phone] ✓ text@745ms | heard: हामरू कॉलिसको लागि यो काम लाग छ
+12 [phone] ✓ text@673ms | heard: एआईले जवाब दिन नसकय कि हुन्छ
+13 [phone] ✓ text@845ms | heard: कल हाम्रू कर्मचारीलाई सार्न मिलछ
+14 [phone] ✓ text@816ms | heard: कल को रिपोर्टे र पाइन्छ
+15 [phone] ✓ text@577ms | heard: कतिकल आयो भने र काहाँ हेर्नी
+16 [phone] ✓ text@260ms | heard: धेरै ग्राहकलाई एकै पटक होन गर्न मिलछ
+17 [phone] ✓ text@738ms | heard: सबै विद्यार्थीलाई सुचनाको कल पठाउनुछ
+18 [phone] ✓ text@380ms | heard: मलाई एक पटक डेमो देखाए दिनुस
+19 [phone] ✓ text@444ms | heard: डिमोएर नखी गरनु पड से
+20 [phone] ✓ text@346ms | heard: म ऐइले वेस्त चु पचिकल गर्नोछ
+21 [phone] ✓ text@805ms | heard: अहले मिटिङगमा छुप भोलि कल गरुँ
+22 [phone] ✓ text@221ms | heard: हामीलाई यो ताइ रैन
+23 [phone] ✓ text@437ms | heard: मलाई रुचि सैनो धन्दे बात
+24 [phone] ✗ text@507ms | heard: tovmantg
+25 [phone] ✓ text@686ms | heard: मक्कोसँग कुरा गर्दैछु
+26 [phone] ✓ text@901ms | heard: मलाई तपाईगो टीम सँग कुरा गर्नुछ
+27 [phone] ✓ text@125ms | heard: मaनageर लाi फोन दिनू
+28 [phone] ✗ text@429ms | heard: l untdndेbarax
+29 [phone] · text@853ms | heard: हाम्ब्रु कलेजमा दिनमा पान्सि कल आउनस कति घर्जा होला
+30 [phone] · text@794ms | heard: हाम्रो आफ्नी सफ्टवेडसँग झोडना मिलछ
+31 [phone] · text@862ms | heard: यजिनको आवाज महिलाको हुन्छकि पुरुसको
+32 [phone] · text@1106ms | heard: हमरो ग्रहकको डाटा सुरक्षित हुन्छ
+33 [phone] · text@583ms | heard: आजो पानी पर्छ कि पर्दैन
+34 [phone] · text@718ms | heard: नेपाल र भारतको क्रिकेट खेल कलेजी त्यो
+35 [phone] · text@617ms | heard: मलाई एउटा रामरु मोबाइल किन्नुछ कुन किन्ने
+36 [phone] · text@891ms | heard: काटमण्डु बाट पोखोर जान कथि घण्टा लाग्छ
+{
+  "n_clips": 36,
+  "n_tier_a": 28,
+  "top1": 26,
+  "top3": 26,
+  "top1_pct": 92.9,
+  "top3_pct": 92.9,
+  "text_ready_ms_p50": 687.0,
+  "text_ready_ms_p90": 857.5,
+  "PASS_top3_90pct": true
+}
+saved /Users/admin/Desktop/stt/results/g3_report_phone.json

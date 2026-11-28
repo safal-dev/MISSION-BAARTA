@@ -1,0 +1,12 @@
+179 seed phrases x 5 repeats = 895 candidate examples
+  20/179 seeds done, 99 examples so far, 26s elapsed
+  40/179 seeds done, 198 examples so far, 54s elapsed
+  60/179 seeds done, 294 examples so far, 80s elapsed
+  80/179 seeds done, 390 examples so far, 109s elapsed
+  100/179 seeds done, 490 examples so far, 142s elapsed
+  120/179 seeds done, 590 examples so far, 175s elapsed
+  140/179 seeds done, 681 examples so far, 214s elapsed
+  160/179 seeds done, 781 examples so far, 258s elapsed
+
+done: 789 train, 87 valid examples
+skipped: 1 empty-asr, 18 retrieval-miss

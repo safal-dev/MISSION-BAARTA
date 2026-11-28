@@ -1,0 +1,6 @@
+Chip: Apple M4
+Cores: 10 total (4 performance + 6 efficiency)
+RAM: 16 GB
+macOS: 15.7.9 (Sequoia), build 24G830
+Arch: arm64
+Date: 2026-11-27

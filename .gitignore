@@ -1,0 +1,29 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# Downloaded public models and binaries — huge, and a one-command `./setup.sh` re-download,
+# not real lost work. Never commit these.
+models/
+llm_models/
+llama.cpp/
+
+# Our own intermediate fine-tuning step — not the final artifact, safe to regenerate by
+# re-running the fuse+dequantize steps in DEVELOPER_HANDOFF.md if ever needed again.
+sim/qwen_fused/
+sim/qwen_fused_deq/
+
+# Round-2 training crashed with no checkpoint (see DEVELOPER_HANDOFF.md) — nothing real here.
+sim/qwen_adapter_v2/
+
+# sim/qwen_adapter/ (the trained LoRA weights) and sim/qwen_finetuned_q4.gguf (the final
+# production model) ARE committed, via Git LFS — see .gitattributes. These are the actual
+# hours-of-work result; everything above this line is either public or regeneratable.
+
+# App runtime dirs (per CLAUDE.md conventions)
+uploads/
+transcripts/
+
+# OS cruft
+.DS_Store

@@ -1,0 +1,116 @@
+pre-synthesising answer bank (cached audio for tiers A and C)…
+ 1 ✗ want A:greet          got C:-              s=0.00 text@385 resp=386 ms (ep 385) | elonmoste
+ 2 ✓ want A:what_is        got A:what_is        s=0.44 text@572 resp=572 ms (ep 397) | तपाइनमरूको कम्पनीले के गर छ
+ 3 ✗ want A:what_is        got C:-              s=0.13 text@373 resp=374 ms (ep 373) | बरता ए i kेo भनुस न
+ 4 ✓ want A:how_works      got A:how_works      s=0.62 text@389 resp=390 ms (ep 389) | यो एजेनगले कसरी काम गर्छ
+ 5 ✓ want A:how_works      got A:how_works      s=0.70 text@392 resp=393 ms (ep 392) | हामिले सुरु गर्नके गर्नुपर्छ
+ 6 ✗ want A:pricing        got B:-              s=0.34 text@588 resp=1366 ms (ep 421) | यो सेवा कोकती पैचा लागछ
+ 7 ✗ want A:pricing        got B:-              s=0.38 text@633 resp=1410 ms (ep 446) | एउटा कल गर्दा कतिचार्ज लाग्छ
+ 8 ✗ want A:languages      got B:-              s=0.41 text@394 resp=1149 ms (ep 394) | यसले नेपाली रामरोसम्म भुझछ
+ 9 ✓ want A:languages      got A:languages      s=0.45 text@407 resp=409 ms (ep 407) | अमरेजी र नेपाली मिसायर बोल्दा हुन्छ
+10 ✗ want A:use_cases      got B:-              s=0.34 text@616 resp=1465 ms (ep 425) | यो कस्तु कस्टु व्यवसायले प्रयोगर्छ
+11 ✓ want A:use_cases      got A:use_cases      s=0.51 text@601 resp=601 ms (ep 436) | हामरो कलेजको लागिरो काम लागछ
+12 ✗ want A:handoff        got C:-              s=0.17 text@401 resp=402 ms (ep 401) | ए आइलि जबाफदिन नसकिकि हुन्छ
+13 ✗ want A:handoff        got B:-              s=0.30 text@394 resp=1193 ms (ep 394) | कल हामरु कर्मचारीलाई सान मिछ
+14 ✗ want A:reports        got C:-              s=0.23 text@583 resp=584 ms (ep 422) | कलको reपोर्ट हेन पाइनछ
+15 ✓ want A:reports        got A:reports        s=0.56 text@541 resp=542 ms (ep 370) | कति कल आयो भनेर कह हेने
+16 ✗ want A:broadcast      got B:-              s=0.28 text@577 resp=1377 ms (ep 387) | तेरै ग्राहकराई एकैबटक फोन गर्न मिलछ
+17 ✗ want A:broadcast      got B:-              s=0.32 text@565 resp=1365 ms (ep 388) | तबै विद्यारथीलाई सुचनाको कल पठाउुनुछ
+18 ✓ want A:demo           got A:demo           s=0.43 text@270 resp=270 ms (ep 270) | मलाई एकपटप डेमु देखाइ दिनुस
+19 ✗ want A:demo           got B:-              s=0.29 text@586 resp=1367 ms (ep 417) | देमु हेर नके गर्नु पर्छ
+20 ✗ want A:callback       got B:-              s=0.37 text@302 resp=1041 ms (ep 302) | म अहिले बेश त छुपथि फोन गर्न
+21 ✓ want A:callback       got A:callback       s=0.65 text@342 resp=342 ms (ep 342) | अहिले मितिन मा छु भोली कुरा गरौ
+22 ✗ want A:not_interested got C:-              s=0.00 text@396 resp=400 ms (ep 396) | amili yu sाhदin
+23 ✗ want A:not_interested got B:-              s=0.35 text@554 resp=1309 ms (ep 387) | मलाई रूजित छैनु धन्यबाग
+24 ✗ want A:who_are_you    got C:-              s=0.00 text@360 resp=361 ms (ep 360) | topain man fe woku ai
+25 ✗ want A:who_are_you    got B:-              s=0.36 text@575 resp=1324 ms (ep 398) | मोको समय कुरा गर्दै छु
+26 ✗ want A:human          got B:-              s=0.37 text@598 resp=1376 ms (ep 400) | मलाई तपाइनको टीम सम्म कुरा गर्नु छ
+27 ✓ want A:human          got A:human          s=0.43 text@235 resp=236 ms (ep 235) | मयानेजर लाई फोन दिनुस
+28 ✗ want A:bye            got B:-              s=0.39 text@581 resp=1311 ms (ep 406) | लग हुन्छ धनिवाद राख्सु
+29 ✓ want B:-              got B:-              s=0.28 text@757 resp=1631 ms (ep 476) | हाम्रो कलेजमा दिनको पा सै कल आउँछ कति खर्च होला
+30 ✗ want B:-              got C:-              s=0.22 text@617 resp=618 ms (ep 429) | हान्रो आफ्ने सफ्ट वेर सँ जोर्ण मिल्छ
+31 ✗ want B:-              got C:-              s=0.24 text@618 resp=619 ms (ep 399) | इजिन्तको आवाज महिलाको हुन्छ किपुरुस को
+32 ✗ want B:-              got C:-              s=0.18 text@553 resp=553 ms (ep 387) | थमरू ग्राहकको डाटा सुरक्षित हुम्स
+33 ✓ want C:-              got C:-              s=0.15 text@357 resp=358 ms (ep 357) | आज पानी पर्ष किपपर देन
+34 ✓ want C:-              got C:-              s=0.19 text@370 resp=371 ms (ep 370) | नेपाल र भारतको क्रिकेट खेल कसले जितियो
+35 ✓ want C:-              got C:-              s=0.17 text@618 resp=618 ms (ep 395) | मलाई एउटा राम रो मोबैल किन्नो छकुन किन्ने
+36 ✓ want C:-              got C:-              s=0.20 text@651 resp=651 ms (ep 437) | कासमा डौमबाटक ोखरा जानकति घण्टा लाग्छ
+{
+  "settings": {
+    "voice": "models/vits-piper-ne_NP-google-medium/ne_NP-google-medium.onnx",
+    "llm_ms": 650,
+    "min_silence": 0.2,
+    "hop": 0.2,
+    "threads": 4,
+    "clean": false,
+    "out": "results/sim_phone_t4_minsil02.json"
+  },
+  "turns": 36,
+  "correct": 14,
+  "by_expected_tier": {
+    "A": {
+      "n": 28,
+      "correct": 9
+    },
+    "B": {
+      "n": 4,
+      "correct": 1
+    },
+    "C": {
+      "n": 4,
+      "correct": 4
+    }
+  },
+  "response_ms_by_actual_tier": {
+    "A": {
+      "p50": 393.0,
+      "p90": 577.8,
+      "max": 601.0,
+      "n": 9
+    },
+    "B": {
+      "p50": 1365.5,
+      "p90": 1448.5,
+      "max": 1631.0,
+      "n": 14
+    },
+    "C": {
+      "p50": 402.0,
+      "p90": 618.8,
+      "max": 651.0,
+      "n": 13
+    }
+  },
+  "endpoint_ms": {
+    "p50": 394.5,
+    "p90": 432.5,
+    "max": 476.0,
+    "n": 36
+  },
+  "text_ready_ms": {
+    "p50": 553.5,
+    "p90": 618.0,
+    "max": 757.0,
+    "n": 36
+  },
+  "llm_budget_ms_for_1s": {
+    "p50": 316.5,
+    "p90": 520.5,
+    "max": 635.0,
+    "n": 36
+  },
+  "retrieval_on_asr_text": {
+    "top1": 23,
+    "top3": 25,
+    "n": 28
+  },
+  "under_1s": 22,
+  "false_cutoffs": 0,
+  "asr_decode_ms": {
+    "p50": 142.5027847290039,
+    "p90": 192.02694892883304,
+    "max": 280.8270454406738,
+    "n": 179
+  }
+}
+2026-11-27 16:49:12.957 python[36045:15391425] 2026-11-27 16:49:12.957831 [E:onnxruntime:, sequential_executor.cc:677 ExecuteKernel] Non-zero status code returned while running Conv node. Name:'/model/feature_extractor/layers/layers.2/conv/Conv' Status Message: GetElementType is not implemented
